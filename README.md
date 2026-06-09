@@ -9,12 +9,10 @@ and it deliberately won't tell you you're ready until you're reliably scoring
 
 ## Run it
 
-**Easiest:** double-click **`start.command`** (it serves the folder locally and opens your browser).
+**Easiest:** double-click **`index.html`** — the app is plain HTML/JS with no build
+step and runs straight from the file system.
 
-**Or** just double-click **`index.html`** — the app is plain HTML/JS with no build step
-and runs straight from the file system.
-
-**Or** from a terminal:
+**Or** from a terminal (gives a stable origin, so progress persists across moves):
 
 ```bash
 cd hyva-exam-trainer
