@@ -1,0 +1,11 @@
+# Dev artifacts / sources (not part of the runnable app)
+reference/
+data/_hyva_docs_index.json
+assets/
+
+# macOS app bundle build output + tooling
+dist/
+build-mac-app.sh
+start.command
+
+.DS_Store
