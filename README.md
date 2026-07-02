@@ -56,15 +56,10 @@ The real exam pass mark is 67%. This trainer only marks you ready when you:
 
 ## Deploying to GitHub Pages
 
-This repository deploys as a static GitHub Pages site through
-`.github/workflows/pages.yml`.
+This repository is configured as a static GitHub Pages site served from the
+`main` branch root. Push changes to `main` and GitHub Pages publishes them at:
 
-For a new repository:
-
-1. Push to `main`.
-2. In GitHub, go to **Settings → Pages**.
-3. Set **Source** to **GitHub Actions**.
-4. Run the **Deploy GitHub Pages** workflow, or push another commit to `main`.
+https://adwise.github.io/hyva-certified-professional-developer-trainer/
 
 The site works from a project path such as
 `/hyva-certified-professional-developer-trainer/` because all asset URLs are
@@ -78,7 +73,6 @@ Only the static app files are needed for the public repo:
 - `app.css`
 - `app.js`
 - `data/*.js`
-- `.github/workflows/pages.yml`
 - `.nojekyll`
 
 Local reference material, generated archives, macOS metadata and app-bundle build
