@@ -3,51 +3,45 @@
 A self-contained study app for the **Hyvä Professional Developer** certification
 (exam built for Hyvä Theme **v1.3.18** · 60 questions · 90 min · **67% to pass**).
 
-It is built straight from the official exam blueprint and the Hyvä documentation,
-and it deliberately won't tell you you're ready until you're reliably scoring
-**well above** the real pass mark.
+It is built from the public exam blueprint and Hyvä documentation, and it
+intentionally uses a stricter readiness gate than the real exam.
 
-## Run it
+> Unofficial study aid. This project is not affiliated with or endorsed by Hyvä.
 
-**Easiest:** double-click **`index.html`** — the app is plain HTML/JS with no build
-step and runs straight from the file system.
+## Open the app
 
-**Or** from a terminal (gives a stable origin, so progress persists across moves):
+- **GitHub Pages:** https://adwise.github.io/hyva-certified-professional-developer-trainer/
+- **Locally:** double-click `index.html`
+- **Local web server:**
 
-```bash
-cd hyva-exam-trainer
-python3 -m http.server 8777
-# then open http://localhost:8777/index.html
-```
+  ```bash
+  python3 -m http.server 8777
+  # then open http://localhost:8777/
+  ```
 
-Your progress (lessons read, mastery, exam history) is saved in the browser's
-`localStorage`, so use the same browser to resume.
+The app is plain HTML, CSS and JavaScript. There is no build step and no backend.
+Progress is stored only in your browser's `localStorage`.
 
 ## What's inside
 
-- **Learn** — every one of the 8 exam topics, broken into the exact blueprint
-  objectives, taught in depth with copy-able code snippets (PHP, layout XML,
-  Tailwind config, Alpine/JS, CSS).
-- **Practice** — the full **95-question** bank with instant feedback and a full
-  explanation after every answer. A **weak-spot drill** uses spaced repetition to
-  resurface what you keep missing.
-- **Mock exam** — 60 questions, a 90:00 timer, sampled by the real topic weighting,
-  with a per-topic breakdown and full answer review.
-- **Dashboard** — an *exam-readiness* meter gated on three things: read every
-  lesson, master every objective (≥80% rolling accuracy), and pass two mock exams
-  at ≥80%.
+- **Learn** — 8 exam topics broken into the blueprint objectives, with code
+  snippets for PHP, layout XML, Tailwind config, Alpine/JS and CSS.
+- **Practice** — a 95-question bank with instant feedback and explanations.
+- **Weak-spot drill** — spaced repetition for questions and objectives you miss.
+- **Mock exam** — 60 questions, a 90-minute timer, real topic weighting and a
+  per-topic review.
+- **Dashboard** — exam-readiness tracking based on reading progress, objective
+  mastery and mock exam results.
 
-## The "you won't fail" mechanism
+## Readiness gate
 
-The real exam needs 67%. This trainer's readiness gate is intentionally stricter:
+The real exam pass mark is 67%. This trainer only marks you ready when you:
 
 1. Read all 25 objective lessons.
-2. Reach ≥80% rolling accuracy on **every** objective.
-3. Pass **two** full mock exams at **≥80%**.
+2. Reach at least 80% rolling accuracy on every objective.
+3. Pass two full mock exams at 80% or higher.
 
-Clear all three and the real 67% bar becomes a formality.
-
-## Topic weighting (matches the exam)
+## Topic weighting
 
 | # | Topic | Weight |
 |---|-------|-------:|
@@ -60,6 +54,32 @@ Clear all three and the real 67% bar becomes a formality.
 | 7 | Frontend Performance | 9% |
 | 8 | Hyvä Features | 19% |
 
-> Content is grounded in the Hyvä docs as of mid-2026. The exam targets v1.3.18
-> (Tailwind **v3**-era config). Where the current docs have moved on to Tailwind v4,
-> lessons flag the split — study the v3 framing for this exam.
+## Deploying to GitHub Pages
+
+This repository deploys as a static GitHub Pages site through
+`.github/workflows/pages.yml`.
+
+For a new repository:
+
+1. Push to `main`.
+2. In GitHub, go to **Settings → Pages**.
+3. Set **Source** to **GitHub Actions**.
+4. Run the **Deploy GitHub Pages** workflow, or push another commit to `main`.
+
+The site works from a project path such as
+`/hyva-certified-professional-developer-trainer/` because all asset URLs are
+relative and routing uses URL hashes.
+
+## Repository hygiene
+
+Only the static app files are needed for the public repo:
+
+- `index.html`
+- `app.css`
+- `app.js`
+- `data/*.js`
+- `.github/workflows/pages.yml`
+- `.nojekyll`
+
+Local reference material, generated archives, macOS metadata and app-bundle build
+outputs are ignored by `.gitignore`.

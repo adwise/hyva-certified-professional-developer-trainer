@@ -1,11 +1,20 @@
-# Dev artifacts / sources (not part of the runnable app)
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local environment / logs
+.env
+.env.*
+*.log
+
+# Local reference/source material not required by the static app
 reference/
 data/_hyva_docs_index.json
 assets/
 
-# macOS app bundle build output + tooling
-dist/
+# Generated desktop app bundles / archives
 build-mac-app.sh
 start.command
-
-.DS_Store
+dist/
