@@ -1,3 +1,7 @@
+<a href="https://www.adwise.nl/">
+    <img src="https://cdn.adwise.nl/hosted_files/github/logo.webp" alt="Adwise" title="Adwise" align="right" height="50" />
+</a>
+
 # Hyvä Certified — Professional Developer Trainer
 
 A self-contained study app for the **Hyvä Professional Developer** certification
